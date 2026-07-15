@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.app-container {
+  display: flex;
+  height: 100vh;
+  width: 100vw;
+  font-family: 'Inter', sans-serif;
+}
+
+.form-panel {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 1px solid #ccc;
+  box-sizing: border-box;
+}
+
+.form-panel label {
+  display: block;
+  margin-bottom: 16px;
+  font-weight: 500;
+  text-align: left;
+}
+
+.form-panel input[type="text"],
+.form-panel select,
+.form-panel textarea {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 8px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+.sentiment-group {
+  margin-bottom: 16px;
+  text-align: left;
+}
+
+.sentiment-options {
+  display: flex;
+  gap: 20px;
+  margin-top: 8px;
+}
+
+.sentiment-option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+.sentiment-option input {
+  width: auto;
+}
+
+.form-panel textarea {
+  min-height: 80px;
+  resize: vertical;
+}
+
+.form-row {
+  display: flex;
+  gap: 16px;
+}
+
+.form-row label {
+  flex: 1;
+}
+
+.materials-group {
+  text-align: left;
+  margin-bottom: 16px;
+}
+
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: normal;
+  margin-bottom: 4px;
+}
+
+.checkbox-label input {
+  width: auto;
+}
+
+.messages-list {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.message {
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 80%;
+  text-align: left;
+}
+
+.message.user {
+  align-self: flex-end;
+  background-color: #d0e8ff;
+}
+
+.message.bot {
+  align-self: flex-start;
+  background-color: #eee;
+}
+
+.chat-input-row {
+  display: flex;
+  gap: 8px;
+}
+
+.chat-input-row input {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+}
+
+.chat-input-row button {
+  padding: 8px 16px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.chat-panel {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+}
+
+.list-section {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.list-section-title {
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.list-subtitle {
+  font-weight: 500;
+  margin: 10px 0 4px;
+}
+
+.empty-text {
+  color: #999;
+  font-style: italic;
+  margin: 4px 0;
+}
+
+.list-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 10px;
+  background: #f4f3ec;
+  border-radius: 4px;
+  margin-bottom: 4px;
+}
+
+.list-item button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999;
+}
+
+.search-add-row {
+  display: flex;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.search-add-row input {
+  flex: 1;
+  padding: 6px;
+  font-size: 14px;
+}
+
+.search-add-row button {
+  padding: 6px 12px;
+  font-size: 13px;
+  cursor: pointer;
+  white-space: nowrap;
+}
